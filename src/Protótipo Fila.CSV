@@ -1,0 +1,8 @@
+Pointer Digital;;;;;;;;;;;;;;;;;;;;;;;
+Processos Logística;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;
+;;;;Etapa 1;Etapa 2;Etapa 3;Etapa 4;Etapa 5;Entrada;;;;;;;Transporte;;;Saída;;;Controle;
+Ações;Número do Pedido;Data do pedido;Status  atual;Embarque;NF Entrada;CTE Entrada;NF Saída;Mov Cte;Número do embarque gerado;Número da Nota Fiscal Entrada;Data de emissão da nota Entrada;Fornecedor;Descrição do produto;Data da coleta;Data de entrega;Número do Documento do CTE;Data CTE;Nome da transportadora;Número da Nota fiscal de Saída;Cliente;CNPJ Cliente;Data último lançamento;Responsável
+Histórico;15768;10/03/2026;FInalizado com sucesso;VERDADEIRO;VERDADEIRO;VERDADEIRO;VERDADEIRO;VERDADEIRO;99999;14000;11/02/2026;XPTO;Fertilizante ABC;10/03/2026;12/03/2026;5453454;10/03/2026;Rodo X;30/04/2049;Agro farma;99.999.999/9999-99;10/03/2026;RPA
+Retry Item;15800;12/03/2026;CTE não localizado;VERDADEIRO;VERDADEIRO;FALSO;FALSO;FALSO;88888;142323;12/02/2026;YZA;Fertilizante XXX;12/03/2026;14/03/2026;5453454;12/03/2026;Transp Y;30/01/1906;Fazenda X;99.999.999/9999-99;12/03/2026;RPA
+;18000;20/03/2026;NFE não localizada;VERDADEIRO;FALSO;FALSO;FALSO;VERDADEIRO;77777;433425;13/02/2026;KKA;Fertilizante B;20/03/2026;22/03/2026;5453454;20/03/2026;ABC Transp;23/07/2262;Sítio Y;99.999.999/9999-99;20/03/2026;Maiquis
